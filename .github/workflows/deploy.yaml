@@ -27,7 +27,7 @@ jobs:
         run: sudo npm i -g serverless-offline@9.0.0
       - name: Install Serverless utils
         run: sudo npm i -g @serverless/utils@6.7.0
-      - uses: aws-actions/configure-aws-credentials@v1
+      - uses: aws-actions/configure-aws-credentials@67fbcbb121271f7775d2e7715933280b06314838 # v1
         with:
           aws-region: 'ap-northeast-1'
           role-to-assume: 'arn:aws:iam::903624094458:role/auriga_deploy'
