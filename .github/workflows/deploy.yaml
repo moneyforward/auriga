@@ -13,12 +13,12 @@ jobs:
       contents: read
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: "14"
-      - uses: actions/setup-go@v4
+      - uses: actions/setup-go@7b8cf10d4e4a01d4992d18a89f4d7dc5a3e6d6f4 # v4.3.0
         with:
           go-version: "1.17"
       - name: Install Serverless CLI
@@ -27,7 +27,7 @@ jobs:
         run: sudo npm i -g serverless-offline@9.0.0
       - name: Install Serverless utils
         run: sudo npm i -g @serverless/utils@6.7.0
-      - uses: aws-actions/configure-aws-credentials@v1
+      - uses: aws-actions/configure-aws-credentials@67fbcbb121271f7775d2e7715933280b06314838 # v1.7.0
         with:
           aws-region: 'ap-northeast-1'
           role-to-assume: 'arn:aws:iam::903624094458:role/auriga_deploy'
